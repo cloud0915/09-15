@@ -84,7 +84,7 @@ html { scroll-padding-top: var(--nav-height); }
 .header-actions { display: none; }
 .menu-overlay { padding-top: calc(var(--nav-height) + 22px); }
 .menu-overlay nav a { font-size: clamp(22px,4vw,40px); }
-#concept h2, #problem h2, #features h2, #scenario h2 {
+#difficulties h2, #concept h2, #problem h2, #features h2, #scenario h2 {
   font-size: clamp(50px,7vw,132px); font-weight: 800; line-height: 1.02;
 }
 #process-heading { font-size: clamp(40px,min(7vw,9vh),124px); font-weight: 800; line-height: 1.02; }
@@ -102,7 +102,7 @@ html { scroll-padding-top: var(--nav-height); }
   :root { --nav-height: 56px; }
   .street-home { font-size: 16px; }
   .product-stage { width: 100%; left: 0; top: 27%; height: 42%; }
-  #concept h2, #problem h2, #features h2, #scenario h2 { font-size: clamp(46px,10vw,60px); }
+  #difficulties h2, #concept h2, #problem h2, #features h2, #scenario h2 { font-size: clamp(46px,10vw,60px); }
 }
 @media (max-height: 520px) {
   :root { --nav-height: 48px; }
